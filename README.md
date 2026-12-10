@@ -10,19 +10,19 @@ This repository contains my completed Data Analytics projects, including Python 
 
 - Tools: Python, Pandas, Matplotlib, Seaborn
 - Focus: Data cleaning, exploratory analysis, sales trends, and business insights.
-- [View Project](DataAnalytics-L1-EDARetailSales/)
+- [View Project](https://github.com/nafisraza8808-netizen/OIBSIP/tree/main/DataAnalytics-L1-EDARetailSales)
 
 ### Task 2: Customer Segmentation
 
 - Tools: Python, Pandas, NumPy, Scikit-learn
 - Focus: RFM Analysis, data standardization, and K-Means clustering.
-- [View Project](DataAnalytics-L1-CustomerSegmentation/)
+- [View Project](https://github.com/nafisraza8808-netizen/OIBSIP/tree/main/DataAnalytics-L1-CustomerSegmentation)
 
 ### Task 3: Cafe Sales Data Cleaning
 
 - Tools: Python, Pandas, NumPy
 - Focus: Missing values, invalid data, data type correction, and dataset preparation.
-- [View Project](DataAnalytics-L1-DataCleaning/)
+- [View Project](https://github.com/nafisraza8808-netizen/OIBSIP/tree/main/DataAnalytics-L1-DataCleaning)
 
 ## Skills Demonstrated
 
