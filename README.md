@@ -7,21 +7,25 @@ This repository contains my completed Data Analytics projects, including Python 
 ## Projects
 
 ### Task 1: Retail Sales Analysis (EDA)
+
 - Tools: Python, Pandas, Matplotlib, Seaborn
 - Focus: Data cleaning, exploratory analysis, sales trends, and business insights.
 - [View Project](DataAnalytics-L1-EDARetailSales/)
 
 ### Task 2: Customer Segmentation
+
 - Tools: Python, Pandas, NumPy, Scikit-learn
 - Focus: RFM Analysis, data standardization, and K-Means clustering.
 - [View Project](DataAnalytics-L1-CustomerSegmentation/)
 
 ### Task 3: Cafe Sales Data Cleaning
+
 - Tools: Python, Pandas, NumPy
 - Focus: Missing values, invalid data, data type correction, and dataset preparation.
 - [View Project](DataAnalytics-L1-DataCleaning/)
 
 ## Skills Demonstrated
+
 - Python
 - Pandas and NumPy
 - Data Cleaning and Preprocessing
@@ -32,6 +36,7 @@ This repository contains my completed Data Analytics projects, including Python 
 - Business Insights
 
 ## Author
+
 **Mohammad Nafees**
 
 Data Analytics Intern
