@@ -44,3 +44,8 @@ Data Analytics Intern
 ---
 
 This repository is created for learning, practical experience, and internship project submission.
+## Project Demo Videos
+
+1. Retail Sales Analysis – [Watch Video](https://youtu.be/R4piuZISTNI?si=PbvY29FmLqIn1Njz)
+2. Customer Segmentation – [Watch Video](https://youtu.be/Ffte8CSitxg?si=Xn4wC8BbHn4xbL63)
+3. Data Cleaning – [Watch Video](https://youtu.be/qcjWwzDcZ5Y?si=sMYRD81VdXGPC8kD)
